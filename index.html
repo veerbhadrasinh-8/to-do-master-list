@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<head>
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="c">Task Manager App</div>
+
+    <div class="category">
+        <h2>Office Tasks</h2>
+        <input type="text" id="office-task-input" placeholder="Add office task...">
+        <button onclick="addTask('office')">Add Task</button>
+        <ul id="office-tasks"></ul>
+    </div>
+
+    <div class="category">
+        <h2>Home Tasks</h2>
+        <input type="text" id="home-task-input" placeholder="Add home task...">
+        <button onclick="addTask('home')">Add Task</button>
+        <ul id="home-tasks"></ul>
+    </div>
+
+    <div class="category">
+        <h2>Personal Tasks</h2>
+        <input type="text" id="personal-task-input" placeholder="Add personal task...">
+        <button onclick="addTask('personal')">Add Task</button>
+        <ul id="personal-tasks"></ul>
+    </div>
+
+    <div class="category">
+        <h2>Banking Tasks</h2>
+        <input type="text" id="banking-task-input" placeholder="Add banking task...">
+        <button onclick="addTask('banking')">Add Task</button>
+        <ul id="banking-tasks"></ul>
+    </div>
+
+    <h2>All Tasks</h2>
+    <ul id="master-list"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
